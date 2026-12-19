@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=RapidFetch
+Comment=Fast, verified HTTP/HTTPS downloads with parallel byte ranges
+Exec=rapidfetch
+Icon=folder-download
+Terminal=false
+Categories=Network;FileTransfer;KDE;Qt;
+Keywords=download;http;https;url;fetch;resume;
+StartupNotify=true
+StartupWMClass=Rapidfetch
